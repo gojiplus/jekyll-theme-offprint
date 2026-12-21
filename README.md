@@ -1,4 +1,4 @@
-# Offprint
+# Offprint: a minimal Jekyll theme for academic personal sites
 
 A Jekyll theme for academic personal sites. One column of well-set text, no
 sidebar, no avatar, no icon fonts, no JavaScript.
